@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-CORS
+PyMySQL
+bcrypt
+cryptography
+python-dotenv
+razorpay
+
